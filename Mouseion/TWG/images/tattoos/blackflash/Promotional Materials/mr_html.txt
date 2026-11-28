@@ -1,0 +1,48 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<title>Michael Rendier Tribal Art</title>
+<style type="text/css">
+<!--
+.style1 {color: #FF0000}
+.style2 {color: #0000FF}
+.style3 {
+	font-size: large;
+	font-weight: bold;
+}
+-->
+</style>
+</head>
+
+<body>
+<div align="center"></div>
+<div align="center">
+  <table border="0" cellpadding="0" cellspacing="0">
+    <tr>
+      <td><img src="http://www.michaelrendier.com/images/tattoos/cockatiel.jpg" width="222" height="200"></td>
+      <td><div align="center" class="style3">Tribal Tattoo Art </div>
+        <table border="0" align="center" cellpadding="0" cellspacing="0">
+          <tr>
+            <td><img src="http://www.michaelrendier.com/images/tattoos/thumbnails/thumbs.gif"></td>
+          </tr>
+        </table>
+        <div align="center">
+          <p><a href="http://www.michaelrendier.com"><strong>www.michaelrendier.com<br>
+          </strong></a></p>
+      </div></td>
+      <td rowspan="2"><div align="center"><img src="http://www.michaelrendier.com/images/tattoos/tradgedy.jpg" width="159" height="200"><br>
+          <img src="http://www.michaelrendier.com/images/tattoos/comedy.jpg" width="149" height="200"></div></td>
+    </tr>
+    <tr>
+      <td colspan="2"><div align="center"><img src="http://www.michaelrendier.com/images/tattoos/mountainpass.jpg" width="291" height="200"></div></td>
+    </tr>
+  </table>
+  <p align="center"><span class="style1">Custom Tribal Commissions</span> - For only <span class="style2">$25</span>, I'll design you a custom unique tribal tattoo!</p>
+  <p align="center"><span class="style1">Tribal Tattoo Flash</span> - 26 pages of flash <span class="style2">$45</span></p>
+  <p align="center"><a href="mailto:rendier@michaelrendier.com">rendier@michaelrendier.com</a><br>
+    <a href="http://www.michaelrendier.com">www.michaelrendier.com</a></p>
+</div>
+</body>
+</html>

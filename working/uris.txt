@@ -1,0 +1,4 @@
+MySQL:
+    mysql://phpmyadmin:@localhost/DelphiChatBot  # [credential removed 2026-11-28 for the historic archive: MySQL URI password]
+    mysql://user:@domain/database  # [credential removed 2026-11-28 for the historic archive: MySQL URI password]
+    sqlite:///database

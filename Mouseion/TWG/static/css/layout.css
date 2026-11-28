@@ -1,0 +1,389 @@
+@charset "utf-8";
+/* CSS Document */
+
+@font-face {
+    font-family: 'rendier';
+    src: url('Wesley__.ttf') format('truetype');
+    font-size: large;
+
+}
+@font-face {
+    font-family: 'radioland';
+    src: url('RADIOLAND.TTF') format('truetype');
+
+}
+
+body {
+    color: #ffffff;
+    background-image: url('../images/backgrounds/Blue-Red-Fabric.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+div {
+    border: 3px double #ff5555
+}
+
+iframe {
+    height: 70vh;
+}
+
+ul {
+    margin: 0;
+    padding-left: 5px;
+}
+
+li {
+    display: inline;
+}
+
+table {
+    height: 100%;
+    cellpadding: 0px;
+    cellspacing: 0px;
+}
+
+h1 {
+    font-family: 'rendier';
+    display: block;
+    font-size: 2em;
+    margin-top: 0.67em;
+    margin-bottom: 0.67em;
+    margin-left: 0;
+    margin-right: 0;
+
+}
+
+h2 {
+    font-family: 'rendier';
+    display: block;
+    font-size: 1.5em;
+    margin-top: 0.83em;
+    margin-bottom: 0.83em;
+    margin-left: 0;
+    margin-right: 0;
+}
+
+.centered {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    border: none;
+}
+
+#redandblue {
+    background-image: url('../images/backgrounds/Blue-Red-Fabric.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.bgimg {
+    background-image: url('../images/backgrounds/bg_opaque.png');
+    background-repeat: repeat;
+}
+
+#box {
+    position: relative;
+    top: 5rem;
+    bottom: 45rem;
+    width: 350px;
+    height: 300px;
+    align: center;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    color: #ffffff;
+    background-color: #aa9999
+    border: 3px double #ff5555;
+}
+
+#page-container {
+    position: relative;
+    bottom: 0;
+    min-height: 100vh;
+    border: none;
+}
+
+#page {
+    width: 880px;
+    height: 70vh;
+    display: block;
+    position: relative;
+    margin-left: auto;
+    margin-right: auto;
+    top: 0;
+    border: none;
+}
+
+#title-page {
+    position: relative;
+    top: 0;
+    bottom: 0;
+    border: 1px solid transparent;
+}
+
+#article-head {
+    font-size: small;
+    background-image: none;
+    background-repeat: repeat;
+    border: none;
+}
+
+
+#article-text {
+    background-image: none;
+    background-repeat: repeat;
+    border: none;
+}
+
+#title {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+#header {
+    font-family: 'rendier';
+    width: 876px;
+    height: 16vh;
+    text-align: center;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    border: 1px solid transparent;
+}
+
+#breadcrumbs {
+    font-family: 'radioland';
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 876px;
+    height: 2vh;
+    text-align: center;
+    bg-color: blue 70%;
+    position: relative;
+    top: 0;
+    botom: 0;
+    border: 1px solid transparent;
+}
+
+#breadcrumbs ul {
+}
+
+#breadcrumbs a {
+    text-decoration: none;
+}
+
+#flashdiv {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    height: 2vh;
+    text-align: center;
+    bg-color: blue 70%;
+    position: relative;
+    top: 0;
+    botom: 0;
+    border: 1px solid transparent;
+
+}
+#content {
+    position: relative;
+    height: 100%;
+    border: 1px solid grey;
+}
+
+.herbcontent {
+    border: none;
+}
+
+.herbcontent img {
+    display: inline-block;
+    height: 150px;
+    width: 200px;
+}
+
+.herbcontent a {
+    target: _blank;
+}
+
+.content {
+    background-image: none;
+    background-repeat: repeat;
+}
+.content a:link {
+    color: cyan;
+}
+
+.content a:visited {
+    color: #F08080;
+}
+
+.content a:hover {
+    color: #00FF00;
+}
+
+.content a:active {
+    color: white;
+}
+
+#menu {
+    position: relative;
+    height: 100%;
+    bottom: 0;
+    border: 1px solid grey;
+}
+
+a {
+    color: cyan;
+}
+
+a:link {
+    color: cyan;
+}
+
+a:visited {
+    color: #F08080;
+}
+
+a:hover {
+    color: #00FF00;
+}
+
+a:active {
+    color: white;
+}
+
+.menu {
+    background-image: none;
+    background-repeat: repeat;
+}
+
+.menu a {
+    display: block;
+    color: cyan;
+    text-decoration: none;
+}
+
+.menu a:link {
+    color: cyan;
+}
+
+.menu a:visited {
+    color: #F08080;
+}
+
+.menu a:hover {
+    color: #00FF00;
+}
+
+.menu a:active {
+    color: white;
+}
+
+#footer {
+    position: relative;
+    align: center;
+    width: 100%;
+    height: 10vh;
+    text-align: center;
+    border: 1px solid transparent;
+    padding-bottom: 0;
+}
+
+#footer table {
+    position: relative;
+    bottom: 0;
+    padding-bottom: 0;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: auto;
+    margin-bottom: auto;
+    cellpadding: 0;
+    cellspacing: 0;
+    border: 1px solid transparent;
+}
+
+/* Dropdown Button */
+.dropbtn {
+  background-color: #333333;
+  color: white;
+  padding: 16px;
+  font-size: 16px;
+  border: none;
+  cursor: pointer;
+}
+
+.dropbtn2 {
+  background-color: #333333;
+  color: white;
+  padding: 16px;
+  font-size: 16px;
+  border: none;
+  cursor: pointer;
+}
+/* Dropdown button on hover & focus */
+.dropbtn:hover, .dropbtn:focus {
+  background-color: #2980B9;
+}
+
+.dropbtn2:hover, .dropbtn2:focus {
+  background-color: #2980B9;
+}
+
+/* The container <div> - needed to position the dropdown content */
+.dropdown {
+  position: relative;
+  display: inline-block;
+  border: 1px solid grey;
+}
+
+.dropmenu {
+    position: relative;
+    display: inline-block;
+    color: white;
+    border: 1px solid grey;
+    background-color: #333333;
+    padding-left: 16px;
+    padding-right: 16px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.dropmenu:hover, .dropbmenu:focus {
+  background-color: #2980B9;
+}
+/* Dropdown Content (Hidden by Default) */
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #222222;
+  min-width: 160px;
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+  border: 1px solid grey;
+  z-index: 1;
+}
+
+.dropdown-content2 {
+  display: none;
+  position: absolute;
+  background-color: #222222;
+  min-width: 160px;
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+  border: 1px solid grey;
+  z-index: 1;
+}
+
+/* Links inside the dropdown */
+.dropdown-content a {
+  color: black;
+  padding: 11px 16px;
+  text-decoration: none;
+  display: block;
+}
+
+/* Change color of dropdown links on hover */
+.dropdown-content a:hover {background-color: #ddd}
+
+/* Show the dropdown menu (use JS to add this class to the .dropdown-content container when the user clicks on the dropdown button) */
+.show {display:block;}

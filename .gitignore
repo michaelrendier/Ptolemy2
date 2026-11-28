@@ -1,0 +1,182 @@
+# Ptolemy2: HISTORIC ARCHIVE .gitignore (2026-11-28)
+#
+# What GitHub receives is Cody's own work: source code, his sites' templates and the media their databases point to.
+# What stays on disk only: other people's software and data, build output, models, archives, books, and the website
+# database dumps that hold real users' e-mail addresses and password hashes. Nothing below is deleted; it is only kept
+# out of the public repository. Credentials in the kept code were removed on 2026-11-28; each removal is marked inline
+# with "[credential removed 2026-11-28 for the historic archive: ...]".
+
+# ── 1. Third-party software: whole projects copied in to build from or learn from (public upstream) ────────────────
+/technical/sourcebuilds/
+/technical/examples/
+/include/ckeditor5/
+/include/gecko/
+/include/zips/
+
+# ── 2. Build output, caches, editor and OS litter ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.qmlc
+*.o
+*.so
+*.a
+*.class
+build/
+dist/
+node_modules/
+site-packages/
+.venv/
+venv/
+.svn/
+.ipynb_checkpoints/
+.pytest_cache/
+Thumbs.db
+.DS_Store
+*.save
+*~
+
+# ── 3. Trained models (third-party weights; re-downloadable) ────────────────────────────────────────────────────────
+/Phaleron/Mask-RCNN/
+*.pb
+*.ckpt*
+*.h5
+*.caffemodel
+*.onnx
+*.tflite
+*.weights
+
+# ── 4. Archives and installers (copies of things kept elsewhere or re-downloadable) ────────────────────────────────
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.gz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.whl
+*.deb
+Miniconda3-*.sh
+
+# ── 5. Third-party datasets and dictionaries ────────────────────────────────────────────────────────────────────────
+/Pharos/Philadelphos/datasets/
+/working/dictionary/words_dictionary.json
+/Phaleron/unicodeList.txt
+
+# ── 6. Books and saved web pages (other authors' copyright; not this archive's to publish) ───────────────────────────
+*.pdf
+*.epub
+*.djvu
+*.mobi
+*.chm
+/media/docs/pypi.org/
+/media/docs/sourceforge.net/
+
+# ── 7. Website database dumps and databases with real users' personal data (kept on disk, never published) ─────────
+/Mouseion/TWG/db/
+/Mouseion/django/mezzanineapp/dev.db
+# The Ptolemy dumps (PTOLdb.sql, localhost_PTOLdb.sql, TESTdb*.sql) hold saved article pages, not users: they stay IN.
+
+# ── 8. SCRIPT-TOUCHED FILES ARE PUSHED (Cody, 2026-11-28, archive pass 2) ────────────────────────────────────────────
+# Rule: anything a script touches goes to GitHub, the same as the media the database links. A scan of every own code file
+# (string literals, src/href/url(), imports; old roots /home/rendier/Ptolemy/ and /home/rendier/JARVIS/ mapped onto this
+# checkout) found 7,274 touched files; the exclusions above that covered them were removed: the whole flipbook library
+# (Mouseion/Library.py, Phaleron/TreasureHunt: page-flipping display in a QtWebView), pdf.js and CKEditor (served by the TWG
+# site), the analog gauge and virtual keyboard widgets, the Kryptos dictionaries, the Archimedes NeuralNetwork datasets, the
+# Wikipedia PDFs WikiGroup.py builds, TWG uploads, and the cherrypy tutorial db (empty). NOT taken from the scan, by
+# judgement: '.' (Phaleron/TreasureHunt/Search.py walks the tree), bare top-level package names (Pharos/Interface.py's menu),
+# and anything a NESTED .gitignore excludes (Tesla/PtolDroid Android /build output, mezzanine local_settings.py).
+# Still excluded: The New Larousse Gastronomique.pdf (137 MB; over GitHub's 100 MB limit). Cody, 2026-11-28: "that's just a dataset to me": left out.
+# The pattern rules (*.pdf *.pb *.zip) stay; the touched files they covered are re-included by name below.
+!/Kryptos/TheCodeBook/old/fonts/Pigpen/pigpen.zip
+!/Mouseion/TWG/static/compressed.tracemonkey-pldi-09.pdf
+!/Mouseion/TWG/static/docs/pdfs/Coding/CodeCharts.pdf
+!/Mouseion/TWG/static/docs/pdfs/Herbs/CapitolReefPlantPhotos.pdf
+!/Mouseion/TWG/static/docs/pdfs/Herbs/CapitolReefPlants.pdf
+!/Mouseion/TWG/static/docs/pdfs/Herbs/UtahNativePlantSociety.pdf
+!/Mouseion/TWG/static/docs/pdfs/Herbs/UtahTrees.pdf
+!/Mouseion/TWG/static/docs/pdfs/Herbs/kolob-terrace-road-hike.pdf
+!/Mouseion/TWG/static/docs/pdfs/Library/Flintknapping.pdf
+!/Mouseion/TWG/static/docs/pdfs/Library/Leather_Work.pdf
+!/Mouseion/TWG/static/docs/pdfs/Library/Southshire.pdf
+!/Mouseion/TWG/static/docs/pdfs/Library/cthulhu.pdf
+!/Mouseion/TWG/static/docs/pdfs/Library/iethandbook.pdf
+!/Mouseion/TWG/static/docs/pdfs/Mesoamerican/The_Olmec_Maize_God_the_Face_of_Corn_In.pdf
+!/Mouseion/TWG/static/docs/pdfs/Mesoamerican/The_Olmec_World_or_the_Formative_Era_Cer.pdf
+!/Mouseion/TWG/static/docs/pdfs/Minerals/Minerals_of_California.pdf
+!/Phaleron/ImageReader/East/opencv-text-detection.zip
+!/Phaleron/ImageReader/frozen_east_text_detection.pb
+!/working/pdfstuff/3-Electrostatics.pdf
+!/Kryptos/TheCodeBook/data/dicts/en/english-words-master.zip
+!/Kryptos/TheCodeBook/data/dicts/en/words.zip
+!/Kryptos/TheCodeBook/data/dicts/en/words_alpha.zip
+!/Kryptos/TheCodeBook/data/dicts/en/words_dictionary.zip
+!/Mouseion/TWG/static/js/ckeditor5/ckeditor5-build-classic-15.0.0.zip
+!/Mouseion/TWG/static/js/flipbookjs/pages.7z
+!/Mouseion/TWG/static/js/flipbookjs/pages.zip
+!/Mouseion/TWG/static/js/flipbookjs/turnjs4-api-docs.pdf
+!/Mouseion/TWG/static/js/pdfjs/web/compressed.tracemonkey-pldi-09.pdf
+!/Mouseion/TWG/uploads/Apple_II_Basic_Programming_Manual.pdf
+!/include/flipbookjs/pages.7z
+!/include/flipbookjs/pages.zip
+!/include/flipbookjs/turnjs4-api-docs.pdf
+!/include/pdfjs/web/compressed.tracemonkey-pldi-09.pdf
+
+# ── 9. COPYRIGHT: left out of the public archive (Cody, 2026-11-28: "skip anything that is going to trip copyright issues") ─
+# Placed LAST so it overrides section 8. Everything here stays on disk; Ptolemy2 is historic and is not meant to be run.
+# Kept (public domain or open licence): the flipbook books Paradise Lost (Milton), Apollo 11 Source Code (NASA), the two US
+# patents; pdf.js (Apache-2.0), CKEditor 5 (GPL), jGestures / jquery.mousewheel, word lists; Cody's own code and site files.
+# turn.js 4.1.0 (c) 2012 Emmanuel Garcia, turnjs.com licence (non-commercial terms): the library, its samples and demo images
+/include/flipbookjs/lib/
+/include/flipbookjs/samples/
+/include/flipbookjs/turnjs4-api-docs.pdf
+/include/flipbookjs/changelog.txt
+/include/flipbookjs/pages.zip
+/include/flipbookjs/pages.7z
+/include/flipbookjs/front-cover.jpg
+/include/flipbookjs/back-cover.jpg
+/include/flipbookjs/blankpage.jpg
+/include/flipbookjs/earth-in-blue-and-red.jpg
+/Mouseion/TWG/static/js/flipbookjs/lib/
+/Mouseion/TWG/static/js/flipbookjs/samples/
+/Mouseion/TWG/static/js/flipbookjs/turnjs4-api-docs.pdf
+/Mouseion/TWG/static/js/flipbookjs/changelog.txt
+/Mouseion/TWG/static/js/flipbookjs/pages.zip
+/Mouseion/TWG/static/js/flipbookjs/pages.7z
+/Mouseion/TWG/static/js/flipbookjs/front-cover.jpg
+/Mouseion/TWG/static/js/flipbookjs/back-cover.jpg
+/Mouseion/TWG/static/js/flipbookjs/blankpage.jpg
+/Mouseion/TWG/static/js/flipbookjs/earth-in-blue-and-red.jpg
+# flipbook books under someone else's copyright, or whose rights are unknown (the Jerik titles: author/permission not on record)
+/include/flipbookjs/books/*
+!/include/flipbookjs/books/Paradise\ Lost\ -\ John\ Milton/
+!/include/flipbookjs/books/Apollo\ 11\ Source\ Code/
+!/include/flipbookjs/books/US\ Patent\ 512340\ -\ Coil\ for\ Electromagnets\ -\ Nikola\ Tesla/
+!/include/flipbookjs/books/US\ Patent\ 20130059018\ -\ Phytocannabinoids\ in\ the\ treatment\ of\ cancer/
+/Mouseion/TWG/static/js/flipbookjs/books/*
+!/Mouseion/TWG/static/js/flipbookjs/books/Paradise\ Lost\ -\ John\ Milton/
+!/Mouseion/TWG/static/js/flipbookjs/books/Apollo\ 11\ Source\ Code/
+!/Mouseion/TWG/static/js/flipbookjs/books/US\ Patent\ 512340\ -\ Coil\ for\ Electromagnets\ -\ Nikola\ Tesla/
+!/Mouseion/TWG/static/js/flipbookjs/books/US\ Patent\ 20130059018\ -\ Phytocannabinoids\ in\ the\ treatment\ of\ cancer/
+# every book / document PDF (other authors); this re-overrides the named PDF re-includes of section 8
+*.pdf
+*.epub
+# saved copies of other sites: Wikipedia article PDFs and pages, images downloaded from news and journal sites
+/media/docs/wikiGroupPdfs/
+/media/docs/en.wikipedia.org/
+/media/images/en.wikipedia.org/
+/media/images/ww.jneurosci.org/
+/media/images/www.huffingtonpost.com/
+/media/images/www.npr.org/
+# uploads (an Apple II manual), and a tutorial bundle under its author's terms (pyimagesearch)
+/Mouseion/TWG/uploads/
+/Phaleron/ImageReader/East/
+# database DATA dumps hold full scraped articles (NPR, HuffPost, Wikipedia); the schema stays
+/PTOLdb.sql
+/localhost_PTOLdb.sql
+/TESTdb.sql
+/TESTdb\ (1).sql
+# the same, for upper/mixed-case extensions (git patterns are case-sensitive)
+*.[Pp][Dd][Ff]
+*.[Ee][Pp][Uu][Bb]

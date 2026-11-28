@@ -1,0 +1,486 @@
+super_digits = {'0':'⁰', '1':'¹', '2':'²', '3':'³', '4':'⁴', '5':'⁵', '6':'⁶', '7':'⁷', '8':'⁸', '9':'⁹'}
+
+super_operators = {'+':'⁺', '-':'⁻', '=':'⁼', '(':'⁽', ')':'⁾'} 
+
+sub_digits = {'0':'₀', '1':'₁', '2':'₂', '3':'₃', '4':'₄', '5':'₅', '6':'₆', '7':'₇', '8':'₈', '9':'₉'}
+
+sub_operators = {'+':'₊', '-':'₋', '=':'₌', '(':'₍', ')':'₎'}
+
+super_lower = {'a':'ᵃ', 'b':'ᵇ', 'c':'ᶜ', 'd':'ᵈ', 'e':'ᵉ', 'f':'ᶠ', 'g':'ᵍ', 'h':'ʰ', 'i':'ⁱ', 'j':'ʲ', 'k':'ᵏ', 'l':'ˡ', 'm':'ᵐ', 'n':'ⁿ', 'o':'ᵒ', 'p':'ᵖ', 'r':'ʳ', 's':'ˢ', 't':'ᵗ', 'u':'ᵘ', 'v':'ᵛ', 'w':'ʷ', 'x':'ˣ', 'y':'ʸ', 'z':'ᶻ'}
+
+super_upper = {'A':'ᴬ', 'B':'ᴮ', 'D':'ᴰ', 'E':'ᴱ', 'G':'ᴳ', 'H':'ᴴ', 'I':'ᴵ', 'J':'ᴶ', 'K':'ᴷ', 'L':'ᴸ', 'M':'ᴹ', 'N':'ᴺ', 'O':'ᴼ', 'P':'ᴾ', 'R':'ᴿ', 'T':'ᵀ', 'U':'ᵁ', 'V':'ⱽ', 'W':'ᵂ'}
+
+sub_lower = {'a':'ₐ', 'e':'ₑ', 'h':'ₕ', 'i':'ᵢ', 'j':'ⱼ', 'k':'ₖ', 'l':'ₗ', 'm':'ₘ', 'n':'ₙ', 'o':'ₒ', 'p':'ₚ', 'r':'ᵣ', 's':'ₛ', 't':'ₜ', 'u':'ᵤ', 'v':'ᵥ', 'x':'ₓ'}
+
+matrix = {'ul':'⌈', 'ur':'⌉', 'll':'⌊', 'lr':'⌋'}
+♈♉♊♋♌♍♎♏♐♑♒♓
+
+√ ∛ ∜ ∑ ∣ ║ ││
+
+⚿ 🗝 🔑 🔏 🔐 🔒 🔓 
+☎🕿📠📟📱🖁
+⌈ ⌉
+⌊ ⌋
+ 𝄼     𝄽     𝄾     𝄿     𝅀     𝅁     𝅂    𝄺   𝄩
+𝅜     𝅝     𝅗𝅥     𝅘𝅥     𝅘𝅥𝅮     𝅘𝅥𝅯     𝅘𝅥𝅰     𝅘𝅥𝅱     𝅘𝅥𝅲  
+𝄞 𝄡 𝄢𝄴 𝄵𝆮 𝆯 𝆰♯♭♮
+𝄜 𝄝
+𝄚
+𝅃   𝅄     𝅅     𝅆     𝅇     𝅈     𝅉      𝅊    𝅋     𝅌     𝅍     𝅎     𝅏     𝅐     𝅑     𝅒     𝅓     𝅔     𝅕     𝅖     𝅗     𝅘     𝅙     𝅚     𝅛  
+
+Length
+㎚ nanometer
+㎛ micrometer
+㎜ millimeter
+㎝ centimeter
+㎞ kilometer
+㏌ inch
+Area
+㎟ FIXME
+㎠
+㎡
+㎢
+volume
+㎣
+㎤
+㎥
+㎦
+㎕
+㎖
+㎗
+㎘
+㏄
+1 cubic metre = 1000 litres
+1 litre = 10 cm × 10 cm × 10 cm
+cc = cubic centimeter = 1/1000 litre.
+Time
+㎰ ADD ME
+㎱
+㎲
+㎳
+Weight
+㎍
+㎎
+㎏
+Bytes
+㎅
+㎆ ?
+㎇
+Frequency: Hertz
+㎐
+㎑
+㎒
+㎓
+㎔
+Voltage
+㎴
+㎵
+㎶
+㎷
+㎸
+㎹
+Watts
+㎺
+㎻
+㎼
+㎽
+㎾
+㎿
+Electrical Resistance: Ohm
+㏀
+㏁
+Electric Current: Ampere
+㎀
+㎁
+㎂
+㎃
+㎄
+Misc
+Note: some of the following are not units.
+
+㎧
+㎨
+㎭ FIX ME
+㎮ FIX ME
+㎯ 
+㎩
+㎪
+㎫
+㎬
+㎈
+㎉
+㍷
+㍸
+㍹
+㎙ frequency modulation
+㍱
+㍲
+㍳ Astronomical unit. ≈ distance of earth to sun.
+㍴
+㍵
+㍶
+㍺
+㎊
+㎋
+㎌
+㏃ becquerel
+㏅
+㏆
+㏇
+㏈ Decibel
+㏉
+㏊
+㏋
+㏍
+㏎
+㏏
+㏐
+㏑
+㏒
+㏓
+㏔
+㏕ 1/1000, used for many things.
+㏖
+㏗
+㏚
+㏛
+㏜
+㏝
+㏞
+㏟
+㏿
+㏂
+㏘
+㏙
+
+
+
+
+
+㎀	pico ampere
+㎁	nano ampere
+㎂	micro ampere
+㎃	milli ampere
+㎄	kilo ampere
+㎅	kilo byte
+㎆	mega byte
+㎇	giga byte
+㎈	calorie
+㎉	kilo calories
+㎊	pico farad
+㎋	nano farad
+㎌	microfarad
+㎍	micro gram
+㎎	milli gram
+㎏	kilo gram
+㎐	hertz
+㎑	kilo hertz
+㎒	mega hertz
+㎓	giga hertz
+㎔	tera hertz
+㎕	micro liter
+㎖	milli liter
+㎗	deci liter
+㎘	kilo liter
+㎙	femto meter
+㎚	nano meter
+㎛	micro meter
+㎜	milli meter
+㎝	centi meter
+㎞	kilo meter
+㎟	milli meter squared
+㎠	centi meter squared
+㎡	meter squared
+㎢	kilo meter squared
+㎣	cubic milli meter
+㎤	cubic centi meter
+㎥	cubic meter
+㎦	cubic kilo meter
+㎧	meter per second
+㎨	meter per second per second
+㎩	pascal (atmospheric pressure)
+㎪	kilo pascal
+㎫	mega pascal
+㎬	giga pascal
+㎭	radian
+㎮	radian per second
+㎯	radian per second per second
+㎰	pico second
+㎱	nano second
+㎲	micro second
+㎳	milli second
+㎴	pico volt
+㎵	nano volt
+㎶	micro volt
+㎷	milli volt
+㎸	kilo volt
+㎹	mega volt
+㎺	pico watt
+㎻	nano watt
+㎼	micro watt
+㎽	milli watt
+㎾	kilo watt
+㎿	mega watt
+㏀	kilo ohm
+㏁	mega ohm
+㏂	ante meridiem
+㏃	Bequerel (radioactivity)
+㏄	cubic centimeter
+㏅	candela (luminosity)
+㏆	equivalent to a Roentgen (radiation exposure)
+㏇	centiare
+㏈	deci bels
+㏉	gray (radiation dose)
+㏊	hectare
+㏋	horsepower (?)
+㏌	inch
+㏍	kilo kaiser (unit of energy)
+㏎	kilometer
+㏏	kilo ton (explosive energy) or knot (non-standard)
+㏐	lumen (luminous flux)
+㏑	natural log
+㏒	logarithm
+㏓	lux (light intensity)
+㏔	milli barn (cross-section) or maybe milli bar (pressure)
+㏕	one thousandth of an inch
+㏖	moles
+㏗	acid/base scale
+㏘	PM (time)
+㏙	parts per million
+㏚	?
+㏛	steradian (solid angle)
+㏜	sievert (dose equivalent)
+㏝	weber (magnetic flux)
+㏞	volt per meter (electric field strength)
+㏟	amp per meter (magnetic field strength)
+
+㋌
+32CC
+㋍
+32CD
+㋎
+32CE
+㋏
+32CF
+㍱
+3371
+㍲
+3372
+㍳
+3373
+㍴
+3374
+㍵
+3375
+㍶
+3376
+㍷
+3377
+㍸
+3378
+㍹
+3379
+㍺
+337A
+㍻
+337B
+㍼
+337C
+㍽
+337D
+㍾
+337E
+㍿
+337F
+㎀
+3380
+㎁
+3381
+㎂
+3382
+㎃
+3383
+㎄
+3384
+㎅
+3385
+㎆
+3386
+㎇
+3387
+㎈
+3388
+㎉
+3389
+㎊
+338A
+㎋
+338B
+㎌
+338C
+㎍
+338D
+㎎
+338E
+㎏
+338F
+㎐
+3390
+㎑
+3391
+㎒
+3392
+㎓
+3393
+㎔
+3394
+㎕
+3395
+㎖
+3396
+㎗
+3397
+㎘
+3398
+㎙
+3399
+㎚
+339A
+㎛
+339B
+㎜
+339C
+㎝
+339D
+㎞
+339E
+㎟
+339F
+㎠
+33A0
+㎡
+33A1
+㎢
+33A2
+㎣
+33A3
+㎤
+33A4
+㎥
+33A5
+㎦
+33A6
+㎧
+33A7
+㎨
+33A8
+㎩
+33A9
+㎪
+33AA
+㎫
+33AB
+㎬
+33AC
+㎭
+33AD
+㎮
+33AE
+㎯
+33AF
+㎰
+33B0
+㎱
+33B1
+㎲
+33B2
+㎳
+33B3
+㎴
+33B4
+㎵
+33B5
+㎶
+33B6
+㎷
+33B7
+㎸
+33B8
+㎹
+33B9
+㎺
+33BA
+㎻
+33BB
+㎼
+33BC
+㎽
+33BD
+㎾
+33BE
+㎿
+33BF
+㏀
+33C0
+㏁
+33C1
+㏂
+33C2
+㏃
+33C3
+㏄
+33C4
+㏅
+33C5
+㏆
+33C6
+㏇
+33C7
+㏈
+33C8
+㏉
+33C9
+㏊
+33CA
+㏋
+33CB
+㏌
+33CC
+㏍
+33CD
+㏎
+33CE
+㏏
+33CF
+㏐
+33D0
+㏑
+33D1
+㏒
+33D2
+㏓
+33D3
+㏔
+33D4
+㏕
+33D5
+㏖
+33D6
+㏗
+33D7
+㏘
+33D8
+㏙
+33D9
+㏚
+33DA
+㏛
+33DB
+㏜
+33DC
+㏝
+33DD
+㏞
+33DE
+㏟
+33DF
